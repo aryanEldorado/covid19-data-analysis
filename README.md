@@ -22,7 +22,10 @@ deaths, and country comparisons.
 | File | Description |
 |------|-------------|
 | `covid19_analysis.ipynb` | Main notebook |
-| `owid-covid-data.csv` | Dataset |
+
+## 📂 Dataset
+Download dataset from Kaggle:
+[Our World in Data - COVID-19](https://www.kaggle.com/datasets/caesarmario/our-world-in-data-covid19-dataset)
 
 ## 🚀 How to Run
 pip install pandas matplotlib seaborn
